@@ -2,7 +2,7 @@
 
 **Facundo Mémoli and Tom Needham**
 
-[Verification script](experiments/verify_core_lower_bound.py) · [All seven figures](figures/README.md) · [How the bound is certified](#how-the-bound-is-certified)
+[Verification script](experiments/verify_core_lower_bound.py) · [Reproduce the verification](#reproduce-the-verification) · [How the bound is certified](#how-the-bound-is-certified)
 
 Can two planar point sets be matched more closely if one of them can move out of the plane? **Yes.** For the two 12-point sets below, a placement in three dimensions gives Hausdorff distance at most $\sqrt{26}$. Every planar rigid motion, including a reflection, gives distance at least $5.31$.
 
@@ -50,5 +50,3 @@ $$
 $$
 R>\frac{1063}{200}-\frac{7}{2000}=5.3115>5.31>\sqrt{26}.
 $$
-
-The remaining [figures from the paper](figures/README.md) illustrate the comparisons for Euclidean sets and for spaces equipped with probability measures.
